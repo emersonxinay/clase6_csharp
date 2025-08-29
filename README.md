@@ -29,3 +29,15 @@ class Program
 ```bash
 git init 
 ``` 
+agregar todos los cambios
+```bash
+git add .
+```
+- poner nombre a la versión
+```bash
+git commit -m "primera versión"
+```
+para verificar la rama 
+```bash 
+git branch
+```
